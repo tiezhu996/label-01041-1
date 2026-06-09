@@ -1,0 +1,41 @@
+version: '3.8'
+
+# 足球联赛积分管理系统 - Docker Compose 配置
+# 使用方法: docker-compose up --build -d
+
+services:
+  # 后端服务 - 足球联赛积分管理系统
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: football-league-backend
+    ports:
+      - "8081:8080"
+    volumes:
+      # 持久化数据目录
+      - football_data:/app/data
+    environment:
+      - TZ=Asia/Shanghai
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - football-network
+    labels:
+      - "com.football-league.service=backend"
+      - "com.football-league.version=1.0.0"
+
+# 数据卷
+volumes:
+  football_data:
+    driver: local
+
+# 网络
+networks:
+  football-network:
+    driver: bridge

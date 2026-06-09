@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#228B22"/>
+      <stop offset="100%" style="stop-color:#006400"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#bg7)" stroke="#FFF" stroke-width="3"/>
+  <text x="50" y="40" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold">³W</text>
+  <text x="50" y="58" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold">ú</text>
+  <text x="50" y="78" text-anchor="middle" fill="#90EE90" font-size="10">HENAN</text>
+  <rect x="40" y="14" width="20" height="12" fill="#FFF" rx="2"/>
+  <text x="50" y="23" text-anchor="middle" fill="#006400" font-size="8" font-weight="bold">ú</text>
+</svg>

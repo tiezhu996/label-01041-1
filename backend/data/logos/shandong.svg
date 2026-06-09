@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6600"/>
+      <stop offset="100%" style="stop-color:#CC3300"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#bg4)" stroke="#FFF" stroke-width="3"/>
+  <text x="50" y="40" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold">q</text>
+  <text x="50" y="58" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold">ðq</text>
+  <text x="50" y="78" text-anchor="middle" fill="#FFD700" font-size="10">SHANDONG</text>
+  <path d="M50,15 L60,25 L55,25 L55,30 L45,30 L45,25 L40,25 Z" fill="#FFF"/>
+</svg>

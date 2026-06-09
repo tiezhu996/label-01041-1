@@ -1,0 +1,145 @@
+# ==================== 通用忽略文件 ====================
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# 编辑器/IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.user
+*.suo
+*.ncb
+*.pdb
+*.idb
+
+# ==================== C/C++ 项目 ====================
+
+# 编译输出
+*.o
+*.obj
+*.so
+*.so.*
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# 构建目录
+build/
+cmake-build-*/
+out/
+bin/
+lib/
+Debug/
+Release/
+x64/
+x86/
+*.dir/
+
+# CMake生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+compile_commands.json
+install_manifest.txt
+
+# Qt相关
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+Makefile.*
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc.cpp
+*_resource.rc
+.qmake.stash
+
+# ==================== 后端项目 (backend/) ====================
+
+backend/build/
+backend/bin/
+backend/*.o
+backend/*.obj
+backend/CMakeCache.txt
+backend/CMakeFiles/
+backend/Makefile
+backend/*.pro.user
+backend/.qmake.stash
+
+# ==================== Docker ====================
+
+# Docker
+.docker/
+*.log
+
+# ==================== 数据和配置 ====================
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+*.env
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ==================== 其他 ====================
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 备份文件
+*.csv.backup_*
+
+# 依赖目录
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+
+# 测试覆盖率
+coverage/
+*.gcov
+*.gcda
+*.gcno
+
+# 文档生成
+docs/_build/
+doxygen/
